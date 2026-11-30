@@ -1,9 +1,5 @@
-MACOSX_SDK_VERSION:
-- '11.0'
 c_stdlib:
-- macosx_deployment_target
-c_stdlib_version:
-- '11.0'
+- vs
 cairo:
 - '1'
 channel_sources:
@@ -11,9 +7,9 @@ channel_sources:
 channel_targets:
 - conda-forge main
 cxx_compiler:
-- clangxx
+- vs
 cxx_compiler_version:
-- '22'
+- '2022'
 eigen_abi_devel:
 - 5.0.1
 expat:
@@ -26,8 +22,6 @@ libboost_python_devel:
 - '1.90'
 librdkit:
 - 2026.03.2
-macos_machine:
-- x86_64-apple-darwin13.4.0
 numpy:
 - '2'
 pin_run_as_build:
@@ -39,4 +33,6 @@ postgresql:
 python:
 - 3.15.* *_cp315
 target_platform:
-- osx-64
+- win-64
+wrapper_flavor:
+- nanobind

@@ -40,3 +40,5 @@ python:
 - 3.15.* *_cp315
 target_platform:
 - linux-64
+wrapper_flavor:
+- boost
