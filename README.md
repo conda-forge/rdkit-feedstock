@@ -1,7 +1,7 @@
 About rdkit-feedstock
 =====================
 
-Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/rdkit-feedstock/blob/main/LICENSE.txt)
+Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/test-rdkit-9621-feedstock/blob/main/LICENSE.txt)
 
 
 About rdkit
@@ -44,6 +44,15 @@ Package license: BSD-3-Clause
 
 Summary: RDKit Python bindings
 
+About rdkit-boost
+-----------------
+
+
+
+Package license: BSD-3-Clause
+
+Summary: Selects the Boost.Python build of the RDKit Python bindings
+
 About rdkit-dev
 ---------------
 
@@ -52,6 +61,15 @@ About rdkit-dev
 Package license: BSD-3-Clause
 
 Summary: Alias package for librdkit-dev + rdkit
+
+About rdkit-nanobind
+--------------------
+
+
+
+Package license: BSD-3-Clause
+
+Summary: Selects the nanobind build of the RDKit Python bindings
 
 About rdkit-postgresql
 ----------------------
@@ -69,8 +87,8 @@ Current build status
 <table><tr>
     <td>GitHub Actions</td>
     <td>
-      <a href="https://github.com/conda-forge/rdkit-feedstock/actions/workflows/conda-build.yml">
-        <img src="https://github.com/conda-forge/rdkit-feedstock/actions/workflows/conda-build.yml/badge.svg?event=push&branch=main">
+      <a href="https://github.com/conda-forge/test-rdkit-9621-feedstock/actions/workflows/conda-build.yml">
+        <img src="https://github.com/conda-forge/test-rdkit-9621-feedstock/actions/workflows/conda-build.yml/badge.svg?event=push&branch=main">
       </a>
     </td>
   </tr>
@@ -80,80 +98,150 @@ Current build status
     <td>
       <details>
         <summary>
-          <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-            <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main">
+          <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+            <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main">
           </a>
         </summary>
         <table>
           <thead><tr><th>Variant</th><th>Status</th></tr></thead>
           <tbody><tr>
-              <td>osx_64_python3.11.____cpython</td>
+              <td>osx_64_python3.11.____cpythonwrapper_flavorboost</td>
               <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.11.____cpython" alt="variant">
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.11.____cpythonwrapper_flavorboost" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_python3.12.____cpython</td>
+              <td>osx_64_python3.11.____cpythonwrapper_flavornanobind</td>
               <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.12.____cpython" alt="variant">
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.11.____cpythonwrapper_flavornanobind" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_python3.13.____cp313</td>
+              <td>osx_64_python3.12.____cpythonwrapper_flavorboost</td>
               <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.13.____cp313" alt="variant">
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.12.____cpythonwrapper_flavorboost" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_python3.14.____cp314</td>
+              <td>osx_64_python3.12.____cpythonwrapper_flavornanobind</td>
               <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.14.____cp314" alt="variant">
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.12.____cpythonwrapper_flavornanobind" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_python3.15.____cp315</td>
+              <td>osx_64_python3.13.____cp313wrapper_flavorboost</td>
               <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.15.____cp315" alt="variant">
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.13.____cp313wrapper_flavorboost" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_python3.11.____cpython</td>
+              <td>osx_64_python3.13.____cp313wrapper_flavornanobind</td>
               <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.11.____cpython" alt="variant">
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.13.____cp313wrapper_flavornanobind" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_python3.12.____cpython</td>
+              <td>osx_64_python3.14.____cp314wrapper_flavorboost</td>
               <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.12.____cpython" alt="variant">
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.14.____cp314wrapper_flavorboost" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_python3.13.____cp313</td>
+              <td>osx_64_python3.14.____cp314wrapper_flavornanobind</td>
               <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.13.____cp313" alt="variant">
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.14.____cp314wrapper_flavornanobind" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_python3.14.____cp314</td>
+              <td>osx_64_python3.15.____cp315wrapper_flavorboost</td>
               <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.14.____cp314" alt="variant">
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.15.____cp315wrapper_flavorboost" alt="variant">
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_python3.15.____cp315</td>
+              <td>osx_64_python3.15.____cp315wrapper_flavornanobind</td>
               <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=1832&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/rdkit-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.15.____cp315" alt="variant">
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_python3.15.____cp315wrapper_flavornanobind" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_python3.11.____cpythonwrapper_flavorboost</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.11.____cpythonwrapper_flavorboost" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_python3.11.____cpythonwrapper_flavornanobind</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.11.____cpythonwrapper_flavornanobind" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_python3.12.____cpythonwrapper_flavorboost</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.12.____cpythonwrapper_flavorboost" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_python3.12.____cpythonwrapper_flavornanobind</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.12.____cpythonwrapper_flavornanobind" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_python3.13.____cp313wrapper_flavorboost</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.13.____cp313wrapper_flavorboost" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_python3.13.____cp313wrapper_flavornanobind</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.13.____cp313wrapper_flavornanobind" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_python3.14.____cp314wrapper_flavorboost</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.14.____cp314wrapper_flavorboost" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_python3.14.____cp314wrapper_flavornanobind</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.14.____cp314wrapper_flavornanobind" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_python3.15.____cp315wrapper_flavorboost</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.15.____cp315wrapper_flavorboost" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_python3.15.____cp315wrapper_flavornanobind</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=None&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/test-rdkit-9621-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_python3.15.____cp315wrapper_flavornanobind" alt="variant">
                 </a>
               </td>
             </tr>
@@ -172,7 +260,9 @@ Current release info
 | [![Conda Recipe](https://img.shields.io/badge/recipe-librdkit-green.svg)](https://anaconda.org/conda-forge/librdkit) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/librdkit.svg)](https://anaconda.org/conda-forge/librdkit) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/librdkit.svg)](https://anaconda.org/conda-forge/librdkit) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/librdkit.svg)](https://anaconda.org/conda-forge/librdkit) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-librdkit--dev-green.svg)](https://anaconda.org/conda-forge/librdkit-dev) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/librdkit-dev.svg)](https://anaconda.org/conda-forge/librdkit-dev) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/librdkit-dev.svg)](https://anaconda.org/conda-forge/librdkit-dev) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/librdkit-dev.svg)](https://anaconda.org/conda-forge/librdkit-dev) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-rdkit-green.svg)](https://anaconda.org/conda-forge/rdkit) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/rdkit.svg)](https://anaconda.org/conda-forge/rdkit) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/rdkit.svg)](https://anaconda.org/conda-forge/rdkit) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/rdkit.svg)](https://anaconda.org/conda-forge/rdkit) |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-rdkit--boost-green.svg)](https://anaconda.org/conda-forge/rdkit-boost) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/rdkit-boost.svg)](https://anaconda.org/conda-forge/rdkit-boost) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/rdkit-boost.svg)](https://anaconda.org/conda-forge/rdkit-boost) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/rdkit-boost.svg)](https://anaconda.org/conda-forge/rdkit-boost) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-rdkit--dev-green.svg)](https://anaconda.org/conda-forge/rdkit-dev) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/rdkit-dev.svg)](https://anaconda.org/conda-forge/rdkit-dev) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/rdkit-dev.svg)](https://anaconda.org/conda-forge/rdkit-dev) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/rdkit-dev.svg)](https://anaconda.org/conda-forge/rdkit-dev) |
+| [![Conda Recipe](https://img.shields.io/badge/recipe-rdkit--nanobind-green.svg)](https://anaconda.org/conda-forge/rdkit-nanobind) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/rdkit-nanobind.svg)](https://anaconda.org/conda-forge/rdkit-nanobind) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/rdkit-nanobind.svg)](https://anaconda.org/conda-forge/rdkit-nanobind) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/rdkit-nanobind.svg)](https://anaconda.org/conda-forge/rdkit-nanobind) |
 | [![Conda Recipe](https://img.shields.io/badge/recipe-rdkit--postgresql-green.svg)](https://anaconda.org/conda-forge/rdkit-postgresql) | [![Conda Downloads](https://img.shields.io/conda/dn/conda-forge/rdkit-postgresql.svg)](https://anaconda.org/conda-forge/rdkit-postgresql) | [![Conda Version](https://img.shields.io/conda/vn/conda-forge/rdkit-postgresql.svg)](https://anaconda.org/conda-forge/rdkit-postgresql) | [![Conda Platforms](https://img.shields.io/conda/pn/conda-forge/rdkit-postgresql.svg)](https://anaconda.org/conda-forge/rdkit-postgresql) |
 
 Installing rdkit
@@ -192,7 +282,7 @@ How to use
 <summary>With conda</summary>
 
 ```
-conda install librdkit librdkit-dev rdkit rdkit-dev rdkit-postgresql
+conda install librdkit librdkit-dev rdkit rdkit-boost rdkit-dev rdkit-nanobind rdkit-postgresql
 ```
 
 </details>
@@ -201,7 +291,7 @@ conda install librdkit librdkit-dev rdkit rdkit-dev rdkit-postgresql
 <summary>With mamba</summary>
 
 ```
-mamba install librdkit librdkit-dev rdkit rdkit-dev rdkit-postgresql
+mamba install librdkit librdkit-dev rdkit rdkit-boost rdkit-dev rdkit-nanobind rdkit-postgresql
 ```
 
 </details>
@@ -211,9 +301,9 @@ mamba install librdkit librdkit-dev rdkit rdkit-dev rdkit-postgresql
 
 ```
 # for adding to your local project
-pixi add librdkit librdkit-dev rdkit rdkit-dev rdkit-postgresql
+pixi add librdkit librdkit-dev rdkit rdkit-boost rdkit-dev rdkit-nanobind rdkit-postgresql
 # for installing globally
-pixi global install librdkit librdkit-dev rdkit rdkit-dev rdkit-postgresql
+pixi global install librdkit librdkit-dev rdkit rdkit-boost rdkit-dev rdkit-nanobind rdkit-postgresql
 ```
 
 </details>

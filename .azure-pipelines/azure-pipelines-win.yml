@@ -8,8 +8,8 @@ jobs:
     vmImage: $(vm_image)
   strategy:
     matrix:
-      win_64_python3.11.____cpython:
-        CONFIG: win_64_python3.11.____cpython
+      win_64_python3.11.____cpythonwrapper_flavorboost:
+        CONFIG: win_64_python3.11.____cpythonwrapper_flavorboost
         UPLOAD_PACKAGES: 'True'
         build_platform: win-64
         build_workspace_dir: D:\\bld\\
@@ -19,9 +19,9 @@ jobs:
         store_build_artifacts: true
         tools_install_dir: D:\Miniforge
         vm_image: windows-2022
-        CONFIG_SHORT: win_64_python3.11.____cpython
-      win_64_python3.12.____cpython:
-        CONFIG: win_64_python3.12.____cpython
+        CONFIG_SHORT: win_64_python3.11.____cpythonwrapper_flavorboost
+      win_64_python3.11.____cpythonwrapper_flavornanobind:
+        CONFIG: win_64_python3.11.____cpythonwrapper_flavornanobind
         UPLOAD_PACKAGES: 'True'
         build_platform: win-64
         build_workspace_dir: D:\\bld\\
@@ -31,9 +31,9 @@ jobs:
         store_build_artifacts: true
         tools_install_dir: D:\Miniforge
         vm_image: windows-2022
-        CONFIG_SHORT: win_64_python3.12.____cpython
-      win_64_python3.13.____cp313:
-        CONFIG: win_64_python3.13.____cp313
+        CONFIG_SHORT: win_64_python3.11.____cpythonwrapper_fla_h14593b31
+      win_64_python3.12.____cpythonwrapper_flavorboost:
+        CONFIG: win_64_python3.12.____cpythonwrapper_flavorboost
         UPLOAD_PACKAGES: 'True'
         build_platform: win-64
         build_workspace_dir: D:\\bld\\
@@ -43,9 +43,9 @@ jobs:
         store_build_artifacts: true
         tools_install_dir: D:\Miniforge
         vm_image: windows-2022
-        CONFIG_SHORT: win_64_python3.13.____cp313
-      win_64_python3.14.____cp314:
-        CONFIG: win_64_python3.14.____cp314
+        CONFIG_SHORT: win_64_python3.12.____cpythonwrapper_flavorboost
+      win_64_python3.12.____cpythonwrapper_flavornanobind:
+        CONFIG: win_64_python3.12.____cpythonwrapper_flavornanobind
         UPLOAD_PACKAGES: 'True'
         build_platform: win-64
         build_workspace_dir: D:\\bld\\
@@ -55,9 +55,9 @@ jobs:
         store_build_artifacts: true
         tools_install_dir: D:\Miniforge
         vm_image: windows-2022
-        CONFIG_SHORT: win_64_python3.14.____cp314
-      win_64_python3.15.____cp315:
-        CONFIG: win_64_python3.15.____cp315
+        CONFIG_SHORT: win_64_python3.12.____cpythonwrapper_fla_h151e215e
+      win_64_python3.13.____cp313wrapper_flavorboost:
+        CONFIG: win_64_python3.13.____cp313wrapper_flavorboost
         UPLOAD_PACKAGES: 'True'
         build_platform: win-64
         build_workspace_dir: D:\\bld\\
@@ -67,7 +67,67 @@ jobs:
         store_build_artifacts: true
         tools_install_dir: D:\Miniforge
         vm_image: windows-2022
-        CONFIG_SHORT: win_64_python3.15.____cp315
+        CONFIG_SHORT: win_64_python3.13.____cp313wrapper_flavorboost
+      win_64_python3.13.____cp313wrapper_flavornanobind:
+        CONFIG: win_64_python3.13.____cp313wrapper_flavornanobind
+        UPLOAD_PACKAGES: 'True'
+        build_platform: win-64
+        build_workspace_dir: D:\\bld\\
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: true
+        tools_install_dir: D:\Miniforge
+        vm_image: windows-2022
+        CONFIG_SHORT: win_64_python3.13.____cp313wrapper_flavo_h57b1b3b4
+      win_64_python3.14.____cp314wrapper_flavorboost:
+        CONFIG: win_64_python3.14.____cp314wrapper_flavorboost
+        UPLOAD_PACKAGES: 'True'
+        build_platform: win-64
+        build_workspace_dir: D:\\bld\\
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: true
+        tools_install_dir: D:\Miniforge
+        vm_image: windows-2022
+        CONFIG_SHORT: win_64_python3.14.____cp314wrapper_flavorboost
+      win_64_python3.14.____cp314wrapper_flavornanobind:
+        CONFIG: win_64_python3.14.____cp314wrapper_flavornanobind
+        UPLOAD_PACKAGES: 'True'
+        build_platform: win-64
+        build_workspace_dir: D:\\bld\\
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: true
+        tools_install_dir: D:\Miniforge
+        vm_image: windows-2022
+        CONFIG_SHORT: win_64_python3.14.____cp314wrapper_flavo_h8bea384d
+      win_64_python3.15.____cp315wrapper_flavorboost:
+        CONFIG: win_64_python3.15.____cp315wrapper_flavorboost
+        UPLOAD_PACKAGES: 'True'
+        build_platform: win-64
+        build_workspace_dir: D:\\bld\\
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: true
+        tools_install_dir: D:\Miniforge
+        vm_image: windows-2022
+        CONFIG_SHORT: win_64_python3.15.____cp315wrapper_flavorboost
+      win_64_python3.15.____cp315wrapper_flavornanobind:
+        CONFIG: win_64_python3.15.____cp315wrapper_flavornanobind
+        UPLOAD_PACKAGES: 'True'
+        build_platform: win-64
+        build_workspace_dir: D:\\bld\\
+        free_disk_space: skip
+        pagefile_size: 0
+        resize_partitions: false
+        store_build_artifacts: true
+        tools_install_dir: D:\Miniforge
+        vm_image: windows-2022
+        CONFIG_SHORT: win_64_python3.15.____cp315wrapper_flavo_h0c033b3c
   timeoutInMinutes: 360
   variables:
     UPLOAD_TEMP: D:\\tmp
