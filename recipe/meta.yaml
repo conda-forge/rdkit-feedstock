@@ -1,6 +1,7 @@
-{% set version = "2026_09_1" %}
-{% set filename = "Release_%s.tar.gz" % version.replace(".", "_") %}
-{% set version = version.replace("_",".") %} # workaround bad conda-forge/rdkit release name interaction
+# Matches RDKit_RELEASENAME on rdkit master, which the tests compare with rdkit.__version__.
+{% set version = "2027.03.1pre" %}
+# The head of rdkit/rdkit#9621 (skearnes/rdkit:fix-python-component-tagging).
+{% set rdkit_commit = "07960764784b2b44c08c66cbb2aeb689732269dc" %}
 
 
 package:
@@ -11,29 +12,12 @@ package:
   version: {{ version }}
 
 source:
-  fn: {{ filename }}
-  url: https://github.com/rdkit/rdkit/archive/{{ filename }}
-  sha256: 86711e340759a3a0678a2e62f54f26f7ff564c3a02de0460f60b1ce89ac1bfe9
+  git_url: https://github.com/skearnes/rdkit.git
+  git_rev: {{ rdkit_commit }}
 
   patches:
     - pg_regress.patch
-    - CMakeLists.txt.patch
     - pyproject.patch
-    # These two backport rdkit/rdkit#9669, which Windows DLL builds of the wrappers
-    # need; drop both once a release includes it.
-    - SubstructDetails.patch
-    # Keeps NOGIL out of the RDBoost DLL interface, which nanobind builds lack.
-    - nanobind-windows.patch
-    # Together these keep librdkit and librdkit-dev identical across wrapper flavors;
-    # drop both once rdkit/rdkit#9621 ships in a release.
-    # Installs Python-coupled files into the python component.
-    - python-component.patch
-    # Makes the installed CMake packages usable: RDKit_HAS_PYTHON_WRAPPERS follows
-    # whether rdkitpython is installed instead of the build option, which would leave
-    # librdkit-dev's value to whichever flavor uploads first; the targets require
-    # C++20; rdkit-config.cmake finds Freetype, Cairo, and EXPAT; and
-    # rdkitpython-config.cmake asks for the Python version it was built against.
-    - cmake-config.patch
 
 build:
   number: 1
