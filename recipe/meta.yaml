@@ -16,6 +16,7 @@ source:
   sha256: 42650cd497f4cb8273c935d75f4b48db6da7b9ddad16a0cb2a46271f509c9760
 
   patches:
+    - c11.patch  # PostgreSQL 19 headers need C11; drop once rdkit/rdkit#9931 is released
     - pg_regress.patch
     - pyproject.patch
 
