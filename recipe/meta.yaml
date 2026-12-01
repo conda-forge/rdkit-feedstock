@@ -16,11 +16,12 @@ source:
   sha256: 3c7c113ccd3e9196f7914d895839e23a3c937da1228b9e0c1c4b50558fe17d75
 
   patches:
+    - c11.patch  # PostgreSQL 19 headers need C11; drop once rdkit/rdkit#9931 is released
     - pg_regress.patch
     - pyproject.patch
 
 build:
-  number: 0
+  number: 1
 
 requirements:
   # See https://conda-forge.org/docs/maintainer/knowledge_base/#placing-requirements-in-build-or-host and
