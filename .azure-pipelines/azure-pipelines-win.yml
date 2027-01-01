@@ -11,7 +11,7 @@ jobs:
       win_64_python3.11.____cpython:
         CONFIG: win_64_python3.11.____cpython
         UPLOAD_PACKAGES: 'True'
-        build_platform: win-64
+        CF_BUILD_PLATFORM: win-64
         build_workspace_dir: D:\\bld\\
         free_disk_space: skip
         pagefile_size: 0
@@ -23,7 +23,7 @@ jobs:
       win_64_python3.12.____cpython:
         CONFIG: win_64_python3.12.____cpython
         UPLOAD_PACKAGES: 'True'
-        build_platform: win-64
+        CF_BUILD_PLATFORM: win-64
         build_workspace_dir: D:\\bld\\
         free_disk_space: skip
         pagefile_size: 0
@@ -35,7 +35,7 @@ jobs:
       win_64_python3.13.____cp313:
         CONFIG: win_64_python3.13.____cp313
         UPLOAD_PACKAGES: 'True'
-        build_platform: win-64
+        CF_BUILD_PLATFORM: win-64
         build_workspace_dir: D:\\bld\\
         free_disk_space: skip
         pagefile_size: 0
@@ -47,7 +47,7 @@ jobs:
       win_64_python3.14.____cp314:
         CONFIG: win_64_python3.14.____cp314
         UPLOAD_PACKAGES: 'True'
-        build_platform: win-64
+        CF_BUILD_PLATFORM: win-64
         build_workspace_dir: D:\\bld\\
         free_disk_space: skip
         pagefile_size: 0
@@ -59,7 +59,7 @@ jobs:
       win_64_python3.15.____cp315:
         CONFIG: win_64_python3.15.____cp315
         UPLOAD_PACKAGES: 'True'
-        build_platform: win-64
+        CF_BUILD_PLATFORM: win-64
         build_workspace_dir: D:\\bld\\
         free_disk_space: skip
         pagefile_size: 0
@@ -70,21 +70,23 @@ jobs:
         CONFIG_SHORT: win_64_python3.15.____cp315
   timeoutInMinutes: 360
   variables:
-    UPLOAD_TEMP: D:\\tmp
+  - name: UPLOAD_TEMP
+    value: D:\\tmp
+  - group: anaconda-org
 
   steps:
     - script: |
         call ".scripts\run_win_build.bat"
       displayName: Run Windows build
       env:
+        CF_BUILD_PLATFORM: $(CF_BUILD_PLATFORM)
         CI: azure
-        CONFIG: $(CONFIG)
         CONDA_BLD_PATH: $(build_workspace_dir)
+        CONFIG: $(CONFIG)
         MINIFORGE_HOME: $(tools_install_dir)
         PYTHONUNBUFFERED: 1
         UPLOAD_PACKAGES: $(UPLOAD_PACKAGES)
         UPLOAD_TEMP: $(UPLOAD_TEMP)
-        build_platform: $(build_platform)
         flow_run_id: azure_$(Build.BuildNumber).$(System.JobAttempt)
         remote_url: $(Build.Repository.Uri)
         sha: $(Build.SourceVersion)

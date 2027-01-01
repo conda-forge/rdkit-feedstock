@@ -1,4 +1,4 @@
-{% set version = "2026_09_3" %}
+{% set version = "2026_09_4" %}
 {% set filename = "Release_%s.tar.gz" % version.replace(".", "_") %}
 {% set version = version.replace("_",".") %} # workaround bad conda-forge/rdkit release name interaction
 
@@ -13,7 +13,7 @@ package:
 source:
   fn: {{ filename }}
   url: https://github.com/rdkit/rdkit/archive/{{ filename }}
-  sha256: 3c7c113ccd3e9196f7914d895839e23a3c937da1228b9e0c1c4b50558fe17d75
+  sha256: 0e583656a559d9d3e53dec6de3a8bf3c5a066e86d3347fa1dc4a2a8dd4a7be8c
 
   patches:
     - pg_regress.patch
